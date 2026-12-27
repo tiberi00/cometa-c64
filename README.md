@@ -40,6 +40,7 @@ It only works with the Cometa board. GEOS and commercial games are not included.
 |---|---|
 | [User manual](manuals/UM-01_User_Manual.pdf) | installing and using Cometa |
 | [C programming guide](manuals/CG-01_C_Programming_Guide.pdf) | C programs for the C64 and the RISC-V |
+| [Technical reference](manuals/TR-01_Technical_Reference.pdf) | how the board and Cometa work inside |
 | [Game developer guide](manuals/SG-01-Game-Developer-Guide.pdf) | writing games with the SDK |
 
 ## Limits

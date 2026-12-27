@@ -40,6 +40,7 @@ Funziona solo con la scheda Cometa. GEOS e i giochi commerciali non sono inclusi
 |---|---|
 | [Manuale utente](manuals/UM-01_User_Manual.pdf) | installare e usare Cometa |
 | [Guida alla programmazione in C](manuals/CG-01_C_Programming_Guide.pdf) | programmi C per il C64 e per il RISC-V |
+| [Riferimento tecnico](manuals/TR-01_Technical_Reference.pdf) | come funzionano dentro la scheda e Cometa |
 | [Guida per chi scrive giochi](manuals/SG-01-Game-Developer-Guide.pdf) | scrivere giochi con l'SDK |
 
 ## Limiti
