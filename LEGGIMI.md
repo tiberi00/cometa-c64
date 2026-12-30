@@ -1,7 +1,7 @@
 # Cometa per il Commodore 64
 
 Una scheda di espansione per il Commodore 64 **vero**, con un suo sistema operativo a finestre.
-[English](README.md)
+**Sito: [cometaboards.eu](https://cometaboards.eu)**, con altre foto, un video e l'SDK per i giochi. [English](README.md)
 
 ![La scheda in un C64](photos/1_board_in_c64.jpg)
 
@@ -12,17 +12,19 @@ Una scheda di espansione per il Commodore 64 **vero**, con un suo sistema operat
 Si inserisce nella porta di espansione e usa un modulo FPGA Sipeed Tang Primer 20K. I programmi girano sempre sul 6510 del C64, e l'uscita video normale continua a funzionare. La scheda aggiunge:
 
 - video e audio HDMI con un solo cavo, senza modifiche dentro il C64
-- una REU da 16 MB
+- una REU da 16 MB (i programmi avviati da Cometa ne vedono 8, il resto lo usa il sistema)
 - una microSD da cui i programmi si caricano come device 8
 - un coprocessore RISC-V a 32 bit programmabile in C
 - un canale in più per suoni campionati sull'HDMI
 
 ## Cometa, il sistema operativo
 
-![Il desktop di Cometa](photos/3_desktop_0.18_english_simulator.png)
+![Il desktop di Cometa](https://cometaboards.eu/img/desktop.jpg)
 
 - desktop 640x480 con lo schermo del C64 in una finestra o a schermo intero
-- RESTORE congela un programma: se ne avvia un altro e poi si riprende il primo
+- fino a quattro programmi aperti, ognuno nella sua finestra. Ne gira uno alla volta: RESTORE lo congela, e un clic sul tasto nel titolo di un'altra finestra riprende quello
+- Nuovo BASIC apre un altro BASIC pulito in una finestra sua
+- scanline a scelta a schermo intero
 - elenco dei file, lettore SID, visualizzatore di immagini ed esadecimale
 - strumenti per scrivere un .D64 su un floppy vero e per salvare un floppy in .D64
 - editor C e compilatore cc65, tutti e due sulla scheda
@@ -30,7 +32,7 @@ Si inserisce nella porta di espansione e usa un modulo FPGA Sipeed Tang Primer 2
 
 ## Scaricare
 
-**[Cometa 0.18 beta](download/Cometa-0.18-beta.zip)**: estrai lo ZIP e copia il contenuto della cartella nella radice di una microSD FAT32. Sul C64 scrivi `LOAD"C64OS",8` e `RUN`. I passi sono in `LEGGIMI.TXT`.
+**[Cometa 0.19 beta](download/Cometa-0.19-beta.zip)**: estrai lo ZIP e copia il contenuto della cartella nella radice di una microSD FAT32. Sul C64 scrivi `LOAD"COMETA",8` e `RUN`. I passi sono in `LEGGIMI.TXT`.
 
 Funziona solo con la scheda Cometa. GEOS e i giochi commerciali non sono inclusi.
 

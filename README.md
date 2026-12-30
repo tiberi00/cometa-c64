@@ -1,7 +1,7 @@
 # Cometa for the Commodore 64
 
 An expansion board for the **real** Commodore 64, with its own windowed operating system.
-[Italiano](LEGGIMI.md)
+**Website: [cometaboards.eu](https://cometaboards.eu)**, with more photos, a video and the game SDK. [Italiano](LEGGIMI.md)
 
 ![The board in a C64](photos/1_board_in_c64.jpg)
 
@@ -12,17 +12,19 @@ An expansion board for the **real** Commodore 64, with its own windowed operatin
 It plugs into the expansion port and is built around a Sipeed Tang Primer 20K FPGA module. Programs still run on the C64's own 6510, and the normal video output keeps working. The board adds:
 
 - HDMI video and sound over one cable, with no changes inside the C64
-- a 16 MB REU
+- a 16 MB REU (programs started from Cometa see 8 MB of it, the rest is used by the system)
 - a microSD card that programs load from as device 8
 - a 32-bit RISC-V coprocessor you can program in C
 - an extra channel for sampled sound over HDMI
 
 ## Cometa, the operating system
 
-![Cometa desktop](photos/3_desktop_0.18_english_simulator.png)
+![Cometa desktop](https://cometaboards.eu/img/desktop.jpg)
 
 - a 640x480 desktop with the C64 screen in a window or full screen
-- RESTORE freezes a program, so you can start another and come back later
+- up to four programs open, each in its own window. One runs at a time: RESTORE freezes it, and one click on another window's title bar button resumes that one
+- New BASIC opens another clean BASIC in its own window
+- optional scanlines in full screen
 - file browser, SID player, picture viewer and hex viewer
 - tools to write a .D64 to a real floppy, and to save a floppy as a .D64
 - a C editor and the cc65 compiler, both running on the board
@@ -30,7 +32,7 @@ It plugs into the expansion port and is built around a Sipeed Tang Primer 20K FP
 
 ## Download
 
-**[Cometa 0.18 beta](download/Cometa-0.18-beta.zip)**: unzip it, then copy what is inside the folder to the root of a FAT32 microSD card. On the C64 type `LOAD"C64OS",8` and `RUN`. The steps are in `README.TXT`.
+**[Cometa 0.19 beta](download/Cometa-0.19-beta.zip)**: unzip it, then copy what is inside the folder to the root of a FAT32 microSD card. On the C64 type `LOAD"COMETA",8` and `RUN`. The steps are in `README.TXT`.
 
 It only works with the Cometa board. GEOS and commercial games are not included.
 
@@ -55,7 +57,7 @@ It only works with the Cometa board. GEOS and commercial games are not included.
 |---|---|
 | ![Board from the side](photos/2_board_side.jpg) | ![C program compiled on the board](photos/4_c_program_compiled_on_c64.jpg) |
 | ![GEOS with two drives](photos/5_geos_two_drives.jpg) | ![Perigeo on a real C64](photos/6_perigeo_game.jpg) |
-| ![Fronti](photos/7_fronti_game_simulator.png) | ![Perigeo](photos/8_perigeo_boss_simulator.png) |
+| ![Perigeo](photos/8_perigeo_boss_simulator.png) | |
 
 The files with `simulator` in the name are screenshots from the simulator. The others are photos of a real C64.
 
